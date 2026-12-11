@@ -8,6 +8,6 @@ if errorlevel 1 (
   powershell -NoProfile -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
   set "PATH=%USERPROFILE%\.local\bin;%PATH%"
 )
-uvx --from git+https://github.com/anjavera/Snag-All-Sorting-Script organize %*
+uvx --from https://github.com/anjavera/Snag-All-Sorting-Script/archive/refs/heads/main.zip organize %*
 echo.
 pause

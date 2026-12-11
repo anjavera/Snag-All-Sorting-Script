@@ -54,11 +54,11 @@ To sort a folder other than Downloads, on Windows drag that folder onto the laun
 If you're comfortable with a terminal, install it once:
 
 ```bash
-uv tool install git+https://github.com/anjavera/Snag-All-Sorting-Script
+uv tool install https://github.com/anjavera/Snag-All-Sorting-Script/archive/refs/heads/main.zip
 ```
 
 (No `uv` yet? [Get it here](https://docs.astral.sh/uv/getting-started/installation/); it sets up
-Python for you. `pip install git+https://github.com/anjavera/Snag-All-Sorting-Script` also works.)
+Python for you. `pip install https://github.com/anjavera/Snag-All-Sorting-Script/archive/refs/heads/main.zip` also works.)
 
 ```bash
 organize                 # preview your Downloads, then asks before moving anything
@@ -85,7 +85,7 @@ organize --undo          # put everything from the last run back
 
 Optional extras: `[heic]` reads iPhone photo dates; `[ocr]` reads scanned PDFs (also needs
 [Tesseract](https://tesseract-ocr.github.io/tessdoc/Installation.html)):
-`uv tool install "snag-all[heic,ocr] @ git+https://github.com/anjavera/Snag-All-Sorting-Script"`.
+`uv tool install "snag-all[heic,ocr] @ https://github.com/anjavera/Snag-All-Sorting-Script/archive/refs/heads/main.zip"`.
 
 ## Let Claude sort the tricky leftovers (optional)
 

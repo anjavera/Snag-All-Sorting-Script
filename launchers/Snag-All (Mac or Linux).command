@@ -6,7 +6,7 @@ if ! command -v uv >/dev/null 2>&1; then
   curl -LsSf https://astral.sh/uv/install.sh | sh
   export PATH="$HOME/.local/bin:$PATH"
 fi
-uvx --from git+https://github.com/anjavera/Snag-All-Sorting-Script organize "$@"
+uvx --from https://github.com/anjavera/Snag-All-Sorting-Script/archive/refs/heads/main.zip organize "$@"
 echo
 read -n 1 -r -s -p "Press any key to close this window..."
 echo
